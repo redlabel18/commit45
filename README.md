@@ -1,39 +1,60 @@
-# commit45
-My C++ solutions and progress for Striver's TUF Commit45 challenge (2027).
+# Striver's TUF Commit45 – 2027 🚀
 
-# Striver TUF Commit45 – 2027
+My personal journey through Striver's TUF Commit45 DSA challenge.
 
-My C++ solutions and learning journey for the 45-day DSA challenge by TakeUForward.
+I'm solving the daily problems using **C++** and documenting my solutions, approaches, and progress here.
 
-- **Challenge:** 1 January – 14 February 2027
+## Challenge Details
+
+- **Challenge:** TUF Commit45
+- **Duration:** 1 January – 14 February 2027
 - **Language:** C++
-- **Goal:** Improve DSA, problem-solving, and consistency.
+- **Duration:** 45 Days
+- **Goal:** Improve problem-solving skills, DSA concepts, and consistency.
 
 ## Repository Structure
 
 ```text
 commit45/
-├── solutions/
-│   ├── day-01/
-│   ├── day-02/
-│   └── ...
+├── README.md
 ├── progress.md
-└── README.md
+├── .gitignore
+└── solutions/
+    ├── day-01-majority-element-i.cpp
+    ├── day-01-kadanes-algorithm.cpp
+    ├── day-01-majority-element-ii.cpp
+    ├── day-01-maximum-product-subarray.cpp
+    └── template.cpp
 ```
 
-## My Rules
+## Daily Progress
 
-- Write my own solutions.
-- Understand the approach before coding.
-- Mention time and space complexity.
-- Review mistakes and improve.
-- Track daily progress honestly.
+| Day | Problems Solved | Status |
+|---|---:|---|
+| Day 01 | 4 | ✅ Completed |
+| Day 02 | — | 🔄 In Progress |
 
-## Compile and Run
+Detailed tracking: [progress.md](progress.md)
 
-```bash
-g++ -std=c++17 -O2 solution.cpp -o solution
-./solution
-```
+## My Learning Rules
 
-**Official Challenge:** https://takeuforward.org/commit-45
+- Solve problems independently before looking at solutions.
+- Understand the algorithm and its logic.
+- Write clean and readable C++ code.
+- Analyse time and space complexity.
+- Maintain consistency throughout the challenge.
+
+## Language & Tools
+
+- C++
+- STL
+- Git
+- GitHub
+
+## Official Challenge
+
+[Striver's TUF Commit45](https://takeuforward.org/commit-45)
+
+---
+
+**One problem at a time. One day at a time. 45 days of consistency!** 💪
